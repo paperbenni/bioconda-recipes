@@ -2,5 +2,5 @@
 # Set REVISION to test an unreleased commit or branch in a PR; it takes
 # precedence over TAG for the checkout and yields a post-release dev version.
 BIOCONDA_UTILS_TAG=v5.4.4
-BIOCONDA_UTILS_REVISION=11795e905d58d933c61889e42055885c59dc1ddf
+BIOCONDA_UTILS_REVISION=e324f259455c69242390dd218fe77223226c1ae2
 BIOCONDA_PIXI_VERSION=v0.86.0
