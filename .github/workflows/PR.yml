@@ -104,6 +104,8 @@ jobs:
               rm -f "$conda_bld"/$n/*.conda
           done
 
+          # handle-merged-pr reads images/ alongside packages/ in linux-packages.
+          # Clear both before export so package preparation preserves the images.
           rm -rf /tmp/artifacts
           bioconda-utils build recipes config.yml \
             --docker --container-export /tmp/artifacts/images \
@@ -119,6 +121,7 @@ jobs:
           for n in index.html channeldata.json linux-64 osx-64 noarch; do
             cp -rv $n /tmp/artifacts/packages || true
           done
+
       - name: Archive packages
         uses: actions/upload-artifact@v6
         with:
